@@ -154,3 +154,18 @@ This codebase has been built with the support of coding agents.
 - [Documentation](https://earendil-works.github.io/gondolin/)
 - [Issue Tracker](https://github.com/earendil-works/gondolin/issues)
 - License: [Apache-2.0](https://github.com/earendil-works/gondolin/blob/main/LICENSE)
+
+
+## Acknowledgements
+
+This project would not exist without the help of many people:
+
+- All contributors who submitted PRs and issues ❤️
+- [Spring Boot](https://spring.io/projects/spring-boot) — for the framework
+- [Flyway](https://flywaydb.org/) — for database migrations
+- The open source community — for inspiration
+
+### Top Contributors
+[![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/brendanreed1/gondolin/graphs/contributors)
+
+Thanks also to our [sponsors and backers](#sponsors)! 💜
