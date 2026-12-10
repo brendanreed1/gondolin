@@ -177,3 +177,33 @@ Corruption risk exists on custom operations.
 ## 📄 License
 ![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 [Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
+
+
+## Scheduled Jobs
+
+gondolin uses Spring `@Scheduled` for background tasks.
+
+### Built-in jobs
+| Job | Schedule | Purpose |
+|-----|----------|---------|
+| `cleanupExpiredTokens` | Every hour | Delete JWTs past TTL |
+| `archiveOldAuditLogs` | Daily 02:00 | Move audit logs to cold storage |
+| `sendWeeklyDigest` | Mon 09:00 | Email weekly activity summary |
+| `refreshFeatureFlags` | Every 5 min | Pull latest flag config |
+
+### Write a custom job
+```java
+@Component
+public class CustomJob {
+
+    @Scheduled(cron = "0 */15 * * * *")  // every 15 minutes
+    public void refreshCache() {
+        log.info("Cache refresh started");
+        // ...
+        log.info("Cache refresh completed");
+    }
+}
+```
+
+### HA mode
+On multi-instance deployments, use ShedLock or Quartz to prevent double-execution.
