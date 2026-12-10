@@ -169,3 +169,11 @@ This project would not exist without the help of many people:
 [![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/brendanreed1/gondolin/graphs/contributors)
 
 Thanks also to our [sponsors and backers](#sponsors)! 💜
+
+
+## 💾 Data Warning
+Make backup before upgrading versions.
+Corruption risk exists on custom operations.
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
